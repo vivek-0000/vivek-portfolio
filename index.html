@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kapakayala Vivek – Software Engineering Intern Candidate</title>
+<meta name="description" content="Full-stack and ML engineer from IIT (ISM) Dhanbad, open to internships.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5fb;--surf:#fff;--ink:#14172b;--mute:#5a5f80;--line:#dde1f0;--acc:#3a4bff;--acc2:#ffb21e;--ok:#14a35a;--a:#3a4bff;--b:#ffb21e;--c:#ff6b5b;--d:#14a35a;color-scheme:light;
+--fd:"Bricolage Grotesque",system-ui,sans-serif;--fb:"Figtree",system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101326;--surf:#181c35;--ink:#eceefb;--mute:#9aa0c4;--line:#2a2f55;--acc:#8a97ff;--ok:#3ddc84;--a:#8a97ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101326;--surf:#181c35;--ink:#eceefb;--mute:#9aa0c4;--line:#2a2f55;--acc:#8a97ff;--ok:#3ddc84;--a:#8a97ff;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--fb);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--fd);line-height:1.05;margin:0;letter-spacing:-.02em}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.logo{font:800 20px var(--fd);text-decoration:none;margin-right:auto}
+nav a.l{text-decoration:none;color:var(--mute);font-weight:500;font-size:15px}
+nav a.l:hover{color:var(--ink)}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid color-mix(in srgb,var(--ok) 45%,transparent);background:color-mix(in srgb,var(--ok) 12%,transparent);color:var(--ink);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:600;text-decoration:none}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 var(--ok);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+#theme{background:none;border:1px solid var(--line);color:var(--ink);width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:16px}
+.hero{padding:72px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(40px,6.4vw,76px);font-weight:800;margin:22px 0}
+.hero p.lead{font-size:20px;color:var(--mute);max-width:34em;margin:0 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 24px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid var(--ink);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--ink);color:var(--bg)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:34px 0 0;padding:0;list-style:none;color:var(--mute);font-size:15px}
+.facts b{color:var(--ink)}
+.stack{position:relative;height:400px}
+.stack .art{position:absolute;width:76%;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 20px 50px -20px rgba(20,23,60,.35);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.stack .art:nth-child(1){left:0;top:0;transform:rotate(-6deg)}
+.stack .art:nth-child(2){right:0;top:60px;transform:rotate(4deg)}
+.stack .art:nth-child(3){left:6%;top:190px;transform:rotate(-2deg)}
+.stack .art:nth-child(4){right:2%;top:250px;transform:rotate(6deg);width:60%}
+.stack:hover .art:nth-child(1){transform:rotate(-9deg) translate(-14px,-10px)}
+.stack:hover .art:nth-child(2){transform:rotate(7deg) translate(14px,-6px)}
+.stack:hover .art:nth-child(3){transform:rotate(-4deg) translate(-10px,10px)}
+.stack:hover .art:nth-child(4){transform:rotate(9deg) translate(12px,10px)}
+.art svg{display:block;width:100%;height:auto}
+section{padding:72px 0}
+h2{font-size:clamp(30px,4vw,46px);font-weight:700;margin-bottom:12px}
+.sub{color:var(--mute);margin:0 0 36px;max-width:38em}
+.proj{display:grid;grid-template-columns:300px 1fr;gap:28px;align-items:start}
+.tabs{display:flex;flex-direction:column;gap:10px}
+.tab{text-align:left;background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:16px 18px;cursor:pointer;color:var(--ink);font:inherit;transition:border-color .2s,background .2s}
+.tab strong{display:block;font:700 18px var(--fd)}
+.tab span{color:var(--mute);font-size:14px}
+.tab[aria-selected="true"]{border-color:var(--acc);box-shadow:inset 4px 0 0 var(--acc)}
+.panel{background:var(--surf);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.panel .art{border-bottom:1px solid var(--line)}
+.panel .body{padding:28px}
+.panel h3{font-size:30px;margin-bottom:6px}
+.panel .pitch{color:var(--mute);margin:0 0 18px}
+.panel ul{padding-left:20px;margin:0 0 22px}
+.panel li{margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{margin:0;border:1px solid var(--line);border-radius:8px;padding:4px 11px;font-size:14px;background:var(--bg)}
+.panel.swap{animation:in .35s ease}
+@keyframes in{from{opacity:.3;transform:translateY(8px)}}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{font-size:20px;margin-bottom:10px}
+.card p{margin:0;color:var(--mute);font-size:15.5px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.contact{background:var(--ink);color:var(--bg);border-radius:28px;padding:56px 40px;text-align:center}
+.contact h2{color:var(--bg)}
+.contact p{max-width:30em;margin:0 auto 28px;opacity:.8}
+.contact .btn{border-color:var(--bg);color:var(--bg)}
+.contact .btn.p{background:var(--bg);color:var(--ink)}
+footer{padding:36px 0 48px;color:var(--mute);font-size:14px;text-align:center}
+@media (max-width:860px){.hero .wrap,.proj,.two{grid-template-columns:1fr}.stack{height:340px;order:-1}.tabs{flex-direction:row;overflow-x:auto;padding-bottom:6px}.tab{min-width:210px}nav a.l{display:none}.contact{padding:44px 22px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="#top">Vivek.</a>
+<a class="l" href="#projects">Projects</a><a class="l" href="#skills">Skills</a><a class="l" href="#about">About</a><a class="l" href="resume.pdf" download="Kapakayala_Vivek_Resume.pdf">Resume</a>
+<a class="pill" href="#contact"><span class="dot"></span>Open to internships</a>
+<button id="theme" aria-label="Toggle light or dark theme">◐</button>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div>
+<span class="pill"><span class="dot"></span>Available for software engineering internships</span>
+<h1>I build full-stack apps and ML systems that actually ship.</h1>
+<p class="lead">I’m Kapakayala Vivek, a third-year Mathematics and Computing student at IIT (ISM) Dhanbad. I’ve deployed four projects end to end, from a React dashboard to LSTM models behind a FastAPI service.</p>
+<div class="btns"><a class="btn p" href="#projects">See my projects</a><a class="btn" href="resume.pdf" download="Kapakayala_Vivek_Resume.pdf">Download resume</a><a class="btn" href="#contact">Hire me for an internship</a></div>
+<ul class="facts"><li><b>1700+</b> CodeChef</li><li><b>1500+</b> Codeforces</li><li><b>AIR 5241</b> JEE Advanced</li><li><b>State-level</b> cricketer</li></ul>
+</div>
+<div class="stack" id="stack" aria-hidden="true"></div>
+</div></header>
+
+<section id="projects"><div class="wrap">
+<h2>Projects I’ve built and deployed</h2>
+<p class="sub">Pick a project to see what it does, how it’s built, and what I’m proud of.</p>
+<div class="proj">
+<div class="tabs" id="tabs" role="tablist" aria-label="Projects"></div>
+<article class="panel" id="panel" role="tabpanel" aria-live="polite"></article>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>What I work with</h2>
+<p class="sub">Comfortable across the stack, with a data and ML core.</p>
+<div class="skills">
+<div class="card"><h3>Languages</h3><p>C, C++, Python, Java, JavaScript, TypeScript, SQL, HTML and CSS.</p></div>
+<div class="card"><h3>Web and backend</h3><p>React, Node.js, Express, REST APIs, JWT auth, MongoDB, MySQL, FastAPI.</p></div>
+<div class="card"><h3>Machine learning</h3><p>TensorFlow, PyTorch, scikit-learn, pandas, NumPy, SHAP, LSTM models, feature engineering.</p></div>
+<div class="card"><h3>Cloud and tools</h3><p>AWS EC2 and S3, Vercel, Railway, Git, Jupyter, Matplotlib.</p></div>
+</div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<h2>Beyond the code</h2>
+<p class="sub">Problem solving and teamwork are habits I’ve built outside the classroom too.</p>
+<div class="two">
+<div class="card"><h3>Education</h3><p><b>IIT (ISM) Dhanbad</b>, Integrated M.Tech in Mathematics and Computing, expected May 2028, GPA 7.75/10. Coursework: DSA in C++, Probability and Statistics in CS, Linear Algebra with computational applications.</p></div>
+<div class="card"><h3>Competitive programming</h3><p>1700+ rating on CodeChef and 1500+ on Codeforces. Strong in data structures and algorithms, and it shows in how I write backend code.</p></div>
+<div class="card"><h3>Leadership</h3><p>Organizer for Concetto’24 (tech fest) and Srijan’24 (cultural fest). NCC cadet at IIT (ISM) and member of the Rhythm spiritual society.</p></div>
+<div class="card"><h3>Sports</h3><p>State-level cricket, plus chess and volleyball. Team sports taught me to communicate under pressure.</p></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="contact">
+<span class="pill" style="color:var(--bg);background:transparent;border-color:var(--ok)"><span class="dot"></span>Open to work</span>
+<h2 style="margin-top:18px">Let’s build something together.</h2>
+<p>I’m looking for a software engineering internship in full-stack or ML. Send me a message and I’ll reply quickly.</p>
+<div class="btns" style="justify-content:center">
+<a class="btn p" href="mailto:vivekthegreat0000@gmail.com">Email me</a>
+<button class="btn" id="copy" style="background:none;cursor:pointer;font:inherit;font-weight:600">Copy email</button>
+<a class="btn" href="https://www.linkedin.com/in/vivek-anand" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/vivek-0000" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="tel:+918919623239">Call</a>
+<a class="btn" href="resume.pdf" download="Kapakayala_Vivek_Resume.pdf">Resume (full-stack)</a>
+<a class="btn" href="resume-ml.pdf" download="Kapakayala_Vivek_Resume_ML.pdf">Resume (ML)</a>
+</div></div></div></section>
+<footer>© 2026 Kapakayala Vivek · Dhanbad, India</footer>
+
+<script>
+var ART={
+food:'<svg viewBox="0 0 400 240"><rect width="400" height="240" fill="var(--b)" opacity=".22"/><circle cx="150" cy="125" r="88" fill="var(--surf)" stroke="var(--b)" stroke-width="6"/><circle cx="150" cy="125" r="62" fill="var(--c)" opacity=".85"/><circle cx="128" cy="108" r="14" fill="var(--d)"/><circle cx="168" cy="140" r="16" fill="var(--b)"/><circle cx="150" cy="118" r="9" fill="var(--surf)"/><path d="M120 28c-8 10 8 14 0 26M150 22c-8 10 8 14 0 26M180 28c-8 10 8 14 0 26" stroke="var(--mute)" stroke-width="4" fill="none" stroke-linecap="round" opacity=".6"/><rect x="262" y="50" width="108" height="52" rx="12" fill="var(--surf)" stroke="var(--line)"/><rect x="274" y="62" width="50" height="8" rx="4" fill="var(--ink)" opacity=".8"/><rect x="274" y="78" width="80" height="8" rx="4" fill="var(--mute)" opacity=".4"/><rect x="262" y="118" width="108" height="52" rx="12" fill="var(--surf)" stroke="var(--line)"/><rect x="274" y="130" width="60" height="8" rx="4" fill="var(--ink)" opacity=".8"/><rect x="274" y="146" width="40" height="8" rx="4" fill="var(--mute)" opacity=".4"/><rect x="262" y="186" width="108" height="30" rx="15" fill="var(--a)"/><rect x="290" y="197" width="52" height="8" rx="4" fill="var(--surf)"/></svg>',
+map:'<svg viewBox="0 0 400 240"><rect width="400" height="240" fill="var(--a)" opacity=".1"/><path d="M0 70h400M0 150h400M90 0v240M250 0v240M330 0v240" stroke="var(--line)" stroke-width="2"/><path d="M30 190C80 190 90 120 140 120S200 60 250 80" stroke="var(--d)" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M250 80C290 96 300 130 330 120" stroke="var(--b)" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M330 120C350 114 360 70 372 52" stroke="var(--c)" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="30" cy="190" r="10" fill="var(--ink)"/><circle cx="372" cy="52" r="10" fill="var(--ink)"/><g transform="translate(150 28)"><circle cx="20" cy="22" r="14" fill="var(--b)"/><rect x="2" y="28" width="62" height="22" rx="11" fill="var(--surf)" stroke="var(--line)"/><rect x="26" y="20" width="44" height="22" rx="11" fill="var(--surf)" stroke="var(--line)"/><rect x="4" y="30" width="58" height="18" rx="9" fill="var(--surf)"/></g><rect x="40" y="206" width="170" height="8" rx="4" fill="var(--line)"/><circle cx="130" cy="210" r="9" fill="var(--a)"/></svg>',
+stock:'<svg viewBox="0 0 400 240"><rect width="400" height="240" fill="var(--d)" opacity=".1"/><g stroke-width="3" stroke-linecap="round"><path d="M40 150v-50" stroke="var(--d)"/><rect x="32" y="112" width="16" height="30" fill="var(--d)"/><path d="M80 170v-60" stroke="var(--c)"/><rect x="72" y="124" width="16" height="36" fill="var(--c)"/><path d="M120 130v-70" stroke="var(--d)"/><rect x="112" y="76" width="16" height="40" fill="var(--d)"/><path d="M160 110v-60" stroke="var(--d)"/><rect x="152" y="64" width="16" height="36" fill="var(--d)"/><path d="M200 120v-60" stroke="var(--c)"/><rect x="192" y="72" width="16" height="34" fill="var(--c)"/></g><path d="M200 90C240 70 270 100 300 60S350 40 380 30" stroke="var(--a)" stroke-width="4" fill="none" stroke-dasharray="3 9" stroke-linecap="round"/><path d="M200 70C240 40 270 70 300 20S350 10 380 4V60C350 70 330 90 300 100S240 130 200 110Z" fill="var(--a)" opacity=".15"/><rect x="30" y="190" width="340" height="30" rx="8" fill="var(--surf)" stroke="var(--line)"/><path d="M42 208l30-10 30 6 30-12 30 8 30-4 30-8 30 6 30-8" stroke="var(--b)" stroke-width="3" fill="none"/></svg>',
+churn:'<svg viewBox="0 0 400 240"><rect width="400" height="240" fill="var(--c)" opacity=".1"/><g transform="rotate(-90 110 120)" fill="none" stroke-width="30"><circle cx="110" cy="120" r="62" stroke="var(--line)"/><circle cx="110" cy="120" r="62" stroke="var(--c)" stroke-dasharray="105 400"/><circle cx="110" cy="120" r="62" stroke="var(--b)" stroke-dasharray="80 400" stroke-dashoffset="-108"/><circle cx="110" cy="120" r="62" stroke="var(--a)" stroke-dasharray="70 400" stroke-dashoffset="-192"/></g><g fill="var(--ink)" opacity=".75"><rect x="220" y="52" width="140" height="14" rx="7" fill="var(--c)"/><rect x="220" y="82" width="104" height="14" rx="7" fill="var(--c)" opacity=".8"/><rect x="220" y="112" width="84" height="14" rx="7" fill="var(--b)"/><rect x="220" y="142" width="58" height="14" rx="7" fill="var(--a)"/><rect x="220" y="172" width="36" height="14" rx="7" fill="var(--a)" opacity=".7"/></g></svg>'};
+var P=[
+{k:'map',n:'Route-Based Weather Visualization',t:'Geospatial app · Live',s:'A travel planner that shows the weather you’ll meet along each route, so you can pick the safest and most comfortable one.',
+p:['Supports multi-stop planning with live geocoding autocomplete, deployed on Vercel and Railway.','Combines OSRM, Nominatim and OpenWeatherMap for routing, geocoding, AQI, UV index and sunrise and sunset data.','Scores each route from 0 to 100 on weather, colors segments by severity, and adds a +3h to +21h forecast slider and elevation profile.','Built for production: TTL caching keyed by geohash, request timeouts, retries, API fallbacks, shareable route URLs and PDF report export.'],
+c:['React','TypeScript','Node.js','Express','Mapbox','OpenWeatherMap','Vercel','Railway']},
+{k:'stock',n:'Stock Price Predictor',t:'ML + full-stack · AWS',s:'Two LSTM models forecast prices from next day up to 60 days, served through an API and a live dashboard.',
+p:['TensorFlow model reached 4.27% MAPE with R² of 0.94; the PyTorch twin reached 4.82% MAPE with R² of 0.88.','Trained on 12 years of data with RSI, MACD and volume features, plus ATR-based prediction intervals.','FastAPI backend with 5 endpoints serves both models concurrently on AWS EC2.','React dashboard on AWS S3 shows candlesticks, RSI, MACD, Bollinger Bands and a TensorFlow vs PyTorch comparison.'],
+c:['Python','TensorFlow','PyTorch','FastAPI','React','Recharts','AWS EC2','AWS S3']},
+{k:'churn',n:'Customer Intelligence and Churn Prediction',t:'Data science · Analytics',s:'Finds why customers leave and predicts who is likely to leave next, with explanations a business team can act on.',
+p:['Cleaned and explored customer data with Pandas and SQL, then engineered features linked to churn.','Compared classification models with stratified validation and fitting metrics.','Used SHAP to explain predictions and surface the key churn drivers.','Built an interactive dashboard for trends and segments, and exposed validated predictions through FastAPI.'],
+c:['Python','Pandas','SQL','scikit-learn','SHAP','FastAPI']},
+{k:'food',n:'GoFood',t:'MERN · Deployed on AWS',s:'A full-stack food delivery app with browsing, search, cart and secure sign-in.',
+p:['Category-based browsing, search and dynamic food cards with full cart management.','Node and Express backend with MongoDB and Mongoose for food and user data.','Passwords hashed with bcrypt and sessions secured with JWT authentication.','Backend deployed on AWS EC2 and wired to the React frontend.'],
+c:['React','Bootstrap','Node.js','Express','MongoDB','JWT','bcrypt','AWS EC2']}];
+var tabs=document.getElementById('tabs'),panel=document.getElementById('panel'),stack=document.getElementById('stack');
+P.forEach(function(p,i){
+ var b=document.createElement('button');b.className='tab';b.setAttribute('role','tab');b.innerHTML='<strong></strong><span></span>';
+ b.firstChild.textContent=p.n;b.lastChild.textContent=p.t;
+ b.onclick=function(){show(i)};tabs.appendChild(b);
+ var d=document.createElement('div');d.className='art';d.innerHTML=ART[p.k];stack.appendChild(d);
+});
+function show(i){
+ var p=P[i];
+ [].forEach.call(tabs.children,function(b,j){b.setAttribute('aria-selected',j===i)});
+ panel.className='panel';void panel.offsetWidth;panel.className='panel swap';
+ panel.innerHTML='<div class="art">'+ART[p.k]+'</div><div class="body"><h3></h3><p class="pitch"></p><ul></ul><ul class="chips"></ul></div>';
+ var q=function(s){return panel.querySelector(s)};
+ q('h3').textContent=p.n;q('.pitch').textContent=p.s;
+ p.p.forEach(function(x){var l=document.createElement('li');l.textContent=x;panel.querySelector('ul').appendChild(l)});
+ p.c.forEach(function(x){var l=document.createElement('li');l.textContent=x;q('.chips').appendChild(l)});
+}
+show(0);
+document.getElementById('copy').onclick=function(){
+ var b=this;try{navigator.clipboard.writeText('vivekthegreat0000@gmail.com').then(function(){b.textContent='Copied'})}catch(e){b.textContent='vivekthegreat0000@gmail.com'}
+};
+document.getElementById('theme').onclick=function(){
+ var r=document.documentElement,dark=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+ r.setAttribute('data-theme',dark?'light':'dark');
+};
+</script>
+</body>
+</html>
